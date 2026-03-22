@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+  .login-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+  }
+  .login-card {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    padding: 40px 44px;
+    width: 100%;
+    max-width: 420px;
+  }
+  .login-title {
+    color: #2ecc71;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    text-align: center;
+  }
+  .inline-row {
+    display: flex;
+    gap: 16px;
+  }
+  .inline-row .form-group { flex: 1; }
+</style>
+
+<div class="login-wrap">
+  <div class="login-card">
+    <div class="login-title">Acessar Conta</div>
+    <form method="POST" action="/">
+      <div class="form-group">
+        <label>CPF (somente números)</label>
+        <input type="text" name="cpf" placeholder="11111111111" maxlength="11" pattern="\d{11}" required autofocus>
+      </div>
+      <div class="form-group">
+        <label>Senha</label>
+        <input type="password" name="senha" required>
+      </div>
+      <button type="submit" style="width:100%; margin-top:8px;">Entrar</button>
+    </form>
+  </div>
+</div>
+
+{% endblock %}

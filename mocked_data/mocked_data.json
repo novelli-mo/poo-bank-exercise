@@ -1,0 +1,37 @@
+{
+  "clientes": [
+    {
+      "cpf": "111.111.111-11",
+      "nome": "Pipoca Meireles Novelli",
+      "data_nascimento": "2022-01-01",
+      "endereco": "Casa da Mônica e do Leo - São Carlos"
+    },
+    {
+      "cpf": "222.222.222-22",
+      "nome": "Pulga Meireles Novelli",
+      "data_nascimento": "2026-11-17",
+      "endereco": "Casa da Mônica e do Leo - São Carlos"
+    }
+  ],
+  "contas": [
+    {
+      "numero": 1,
+      "agencia": "0001",
+      "tipo": "ContaCorrente",
+      "limite": 50000.0,
+      "limite_saques": 3,
+      "saldo": 2925000.0,
+      "cpf_cliente": "111.111.111-11"
+    },
+    {
+      "numero": 2,
+      "agencia": "0001",
+      "tipo": "ContaCorrente",
+      "limite": 20.0,
+      "limite_saques": 2,
+      "saldo": 400.0,
+      "cpf_cliente": "222.222.222-22"
+    }
+  ],
+  "transacoes": []
+}
